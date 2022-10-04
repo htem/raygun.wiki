@@ -9,19 +9,22 @@ def build_system(self):
 ```
 ## Example Config: CARE
 
+### `framework`: 
+> Specifies which ML framework to use. Currently only supports "torch"
+
 ### `networks_types`:
 > `lorem`: Ipsum
 
 ### `networks_kwargs`:
 > `lorem`: Ipsum
 
-### `model_types`:
+### `model_type`:
 > `lorem`: Ipsum
 
 ### `model_kwargs`:
 > `lorem`: Ipsum
 
-### `optimization_types`:
+### `optimization_type`:
 > `lorem`: Ipsum
 
 ### `optimization_kwargs`:
@@ -33,7 +36,7 @@ def build_system(self):
 ### `datapipes_kwargs`:
 > `lorem`: Ipsum
 
-### `trainer_types`:
+### `trainer_type`:
 > `log_dir`: specifies relative directory to save tensorboard files to during training.
 
 ### `trainer_kwargs`:
