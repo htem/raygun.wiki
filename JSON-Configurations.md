@@ -12,6 +12,9 @@ def build_system(self):
 ### `framework`: 
 > Specifies which ML framework to use. Currently only supports "torch"
 
+### `system_type`:
+> Specifies which System to use.
+
 ### `networks_types`:
 > `lorem`: Ipsum
 
