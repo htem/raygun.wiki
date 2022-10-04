@@ -8,4 +8,5 @@ def build_system(self):
         self.setup_trainer()
 ```
 ## Example Config: CARE
-### train_kwargs
+### `train_kwargs`:
+> `log_dir`: specifies relative directory to save tensorboard files to during training.
