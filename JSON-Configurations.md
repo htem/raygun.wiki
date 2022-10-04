@@ -1,4 +1,4 @@
-### Keep in mind, our default `build_system()` is:
+Keep in mind, our default `build_system()` is:
 ```python
 def build_system(self):
         self.setup_networks()
@@ -7,3 +7,5 @@ def build_system(self):
         self.setup_datapipes()
         self.setup_trainer()
 ```
+## Example Config: CARE
+### train_kwargs
